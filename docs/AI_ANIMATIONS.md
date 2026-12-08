@@ -331,6 +331,18 @@ pass `--verify`, and none has been tried on hardware. `santa_sleigh` and
 | `santa_sleigh` | ![santa_sleigh](gifs/santa_sleigh.gif) | Santa's sleigh at night: a red sleigh with a magenta sack, pulled by three galloping yellow reindeer with white antlers, Rudolph's red nose blinking at the front, arcs over a row of snowy blue rooftops with lit windows and red chimneys, past a full moon, trailing white, cyan and blue sparkle. A present drops off the back down a chimney and that house's windows flash. Then HO HO HO! lands a word at a time, each flashing red. 53 frames at 110ms. |
 | `gift_unwrap` | ![gift_unwrap](gifs/gift_unwrap.gif) | A red present with a yellow ribbon, magenta lid and yellow bow twitches, then shakes harder and hops until the lid and bow blow off out of the top. Confetti in every colour sprays out of the box and flutters down across the panel to settle on the floor while HAPPY in green and HOLIDAYS in red land a letter a frame, each flashing white, then twinkle. The lid drops back on for the loop. 53 frames at 110ms. |
 
+**Rotoscoped, by 21 agents.** `rotoscope_sleigh` was made the same day by a
+workflow of 20 frame agents and one coordinator: each agent traced one frame
+of `santa_sleigh` (every other frame of the crossing) and redrew it in its own
+style, each frame in `tools/animations/rotoscope_sleigh/frame_NN.py`; the
+coordinator wrote `rotoscope_sleigh.py` to assemble them. It reads its frames
+from `santa_sleigh.jt`, so regenerating that changes this. Passes `--verify`;
+not tried on hardware.
+
+| Animation | Preview | Description |
+| --- | --- | --- |
+| `rotoscope_sleigh` | ![rotoscope_sleigh](gifs/rotoscope_sleigh.gif) | Santa's sleigh crossing the rooftops, rotoscoped from `santa_sleigh` with every frame in a different style: traced white outline, sunset silhouette, neon, pointillism, stained glass, woodcut, blueprint, photo negative, thermal camera, crayon, halftone, green phosphor terminal, pop art, Christmas jumper knit, shadow puppet, X-ray, cubist, snow globe, chalkboard and glitch. The sleigh and reindeer stay where they were in the source, so the motion holds together while the look changes every frame. 20 frames at 160ms. |
+
 ## Claude Fable 5.2
 
 Created 2026-11-09 for a request for ten animations of free choice. All are

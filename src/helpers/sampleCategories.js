@@ -55,6 +55,7 @@ export const CATEGORIES = [
     label: 'Christmas',
     names: [
       'gift_unwrap',
+      'rotoscope_sleigh',
       'santa_sleigh',
       'xmas_tree',
     ],
