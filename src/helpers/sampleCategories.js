@@ -51,6 +51,15 @@ export const CATEGORIES = [
     ],
   },
   {
+    id: 'christmas',
+    label: 'Christmas',
+    names: [
+      'gift_unwrap',
+      'santa_sleigh',
+      'xmas_tree',
+    ],
+  },
+  {
     id: 'election',
     label: 'Election Day',
     names: [

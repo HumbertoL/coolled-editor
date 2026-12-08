@@ -317,6 +317,20 @@ palette, so the turkey is red.
 | `turkey_strut` | ![turkey_strut](gifs/turkey_strut.gif) | A turkey with a red body, magenta wing, cyan head, yellow beak and legs and a swinging red wattle struts in from the left with its tail folded, stops mid-panel and opens it a feather a frame into a full fan, banded yellow, green, magenta and red with white tips. Twice it thrusts its head forward, beak open, and GOBBLE lands on the right in white, top line then bottom, flashing on the beat while the fan rattles. Then it struts off right, straight across its own words. 53 frames at 110ms. |
 | `autumn_leaves` | ![autumn_leaves](gifs/autumn_leaves.gif) | GIVE THANKS in white across the middle while twenty red, yellow and magenta leaves tumble down over it, each spinning from full face to edge-on and back as it sways on its own phase, some passing in front of the letters and some behind. Mid-loop a gust of cyan and blue wind streaks sweeps every leaf a full panel-width to the right before it dies back to a drift. 48 frames at 110ms. Seamless. |
 
+### Christmas
+
+Made 2026-12-08 for a request for three Christmas animations. Drawn and
+reviewed directly against frames rendered from the written files; all three
+pass `--verify`, and none has been tried on hardware. `santa_sleigh` and
+`gift_unwrap` are 53 frames (30,528 bytes) and `xmas_tree` 48, so send with
+`--command-timeout 8`.
+
+| Animation | Preview | Description |
+| --- | --- | --- |
+| `xmas_tree` | ![xmas_tree](gifs/xmas_tree.gif) | A three-tier green Christmas tree in a yellow pot on the left, hung with yellow bead garlands that shimmer white and ornaments in red, magenta, cyan and white blinking on their own phases, under a star that pulses white with rays on the beat. MERRY in red and CHRISTMAS in green fill the right, a white glint sweeping each word in turn, while white, cyan and blue snow falls behind. 48 frames at 120ms. Seamless. |
+| `santa_sleigh` | ![santa_sleigh](gifs/santa_sleigh.gif) | Santa's sleigh at night: a red sleigh with a magenta sack, pulled by three galloping yellow reindeer with white antlers, Rudolph's red nose blinking at the front, arcs over a row of snowy blue rooftops with lit windows and red chimneys, past a full moon, trailing white, cyan and blue sparkle. A present drops off the back down a chimney and that house's windows flash. Then HO HO HO! lands a word at a time, each flashing red. 53 frames at 110ms. |
+| `gift_unwrap` | ![gift_unwrap](gifs/gift_unwrap.gif) | A red present with a yellow ribbon, magenta lid and yellow bow twitches, then shakes harder and hops until the lid and bow blow off out of the top. Confetti in every colour sprays out of the box and flutters down across the panel to settle on the floor while HAPPY in green and HOLIDAYS in red land a letter a frame, each flashing white, then twinkle. The lid drops back on for the loop. 53 frames at 110ms. |
+
 ## Claude Fable 5.2
 
 Created 2026-11-09 for a request for ten animations of free choice. All are
